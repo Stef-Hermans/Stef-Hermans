@@ -11,18 +11,23 @@
   <img src="https://komarev.com/ghpvc/?username=Stef-Hermans&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-- 👨‍💻 All of my projects are available at [stef-hermans.vercel.app](https://stef-hermans.vercel.app/)
-- 🎓 Studying **Digital Experience Design** at Thomas More
-- 🔭 Currently learning **Three.js**, so expect things to start spinning
-- 🎨 Favourite spot: where design, interaction and code meet
-- ⚽ Offline: running, football, sailing, cooking and petting every dog I meet
-- ⚡ Fun fact: my code always works on the first try. Both times.
+```ts
+const stef = {
+  portfolio:     "stef-hermans.vercel.app",
+  studying:      "Digital Experience Design @ Thomas More",
+  learning:      "Three.js",        // so expect things to start spinning
+  favouriteSpot: "where design, interaction and code meet",
+  offline:       ["running", "football", "sailing", "cooking", "petting every dog I meet"],
+  funFact:       "my code always works on the first try. Both times.",
+};
+```
+
+<p align="left">👉 All of my projects are available at <a href="https://stef-hermans.vercel.app/"><b>stef-hermans.vercel.app</b></a></p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="https://www.linkedin.com/in/stef-hermans-7271b3330" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
   <a href="https://www.hackerrank.com/stefhermans" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" /></a>
-  <a href="mailto:stefhermans060403@gmail.com"><img align="center" src="https://img.shields.io/badge/-Mail%20me-0e75b6?style=flat&logo=gmail&logoColor=white" alt="Mail" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -33,11 +38,20 @@
 
 <h3 align="left">Some stats (don't judge):</h3>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Stef-Hermans&show_icons=true&hide_border=true&locale=en" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stef-Hermans&layout=compact&hide_border=true" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
+  </picture>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Stef-Hermans&hide_border=true" alt="Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Stef-Hermans&theme=dark&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=Stef-Hermans&hide_border=true" alt="Streak" />
+  </picture>
 </p>
 
 <h3 align="left">Joke of the day:</h3>
