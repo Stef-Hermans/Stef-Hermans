@@ -3,12 +3,15 @@
 
 <p align="center">
   <a href="https://stef-hermans.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=520&lines=Designer+by+day%2C+developer+by+night;Debugger+24%2F7+%F0%9F%90%9B;Pixels+%2B+code+%3D+%E2%9D%A4%EF%B8%8F;It+works+on+my+machine+%C2%AF%5C_(%E3%83%84)_%2F%C2%AF" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Designer+by+day%2C+developer+by+night;Debugger+24%2F7+%F0%9F%90%9B;Pixels+%2B+code+%3D+%E2%9D%A4%EF%B8%8F;It+works+on+my+machine+%C2%AF%5C_(%E3%83%84)_%2F%C2%AF" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=520&lines=Designer+by+day%2C+developer+by+night;Debugger+24%2F7+%F0%9F%90%9B;Pixels+%2B+code+%3D+%E2%9D%A4%EF%B8%8F;It+works+on+my+machine+%C2%AF%5C_(%E3%83%84)_%2F%C2%AF" alt="Typing SVG" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Stef-Hermans&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Stef-Hermans&label=Profile%20visitors&color=0969DA&style=flat-square" alt="Profile views" />
 </p>
 
 ```ts
@@ -41,23 +44,26 @@ const stef = {
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
-    <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+    <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
-    <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
+    <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Stef-Hermans&theme=dark&hide_border=true" />
-    <img src="https://streak-stats.demolab.com?user=Stef-Hermans&hide_border=true" alt="Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Stef-Hermans&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&border_radius=10" />
+    <img src="https://streak-stats.demolab.com?user=Stef-Hermans&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=1F2328&dates=656D76&border_radius=10" alt="Streak" />
   </picture>
 </p>
 
 <h3 align="left">Joke of the day:</h3>
 <p align="center">
-  <img src="https://readme-jokes.vercel.app/api?hideBorder" alt="Random dev joke" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-jokes.vercel.app/api?bgColor=%230D1117&textColor=%23C9D1D9&qColor=%2358A6FF&aColor=%23C9D1D9&borderColor=%2330363D" />
+    <img src="https://readme-jokes.vercel.app/api?bgColor=%23FFFFFF&textColor=%231F2328&qColor=%230969DA&aColor=%231F2328&borderColor=%23D0D7DE" alt="Random dev joke" />
+  </picture>
 </p>
 
 <h3 align="left">Meanwhile, a snake is eating my commits:</h3>
