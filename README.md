@@ -18,7 +18,7 @@ const stef = {
   learning:      "Three.js",        // so expect things to start spinning
   favouriteSpot: "where design, interaction and code meet",
   offline:       ["running", "football", "sailing", "cooking", "petting every dog I meet"],
-  funFact:       "my code always works on the first try. Both times.",
+  funFact:       "My brain is like my browser: 47 tabs open, and I still can't figure out   where the music is coming from.",
 };
 ```
 
