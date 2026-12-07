@@ -19,6 +19,7 @@ const stef = {
   favouriteSpot: "where design, interaction and code meet",
   offline:       ["running", "football", "sailing", "cooking", "petting every dog I meet"],
   funFact:       "My brain is like my browser: 47 tabs open, and I still can't figure out where the music is coming from.",
+  reasonForPfp:  "That's me when I try to code and it just won't work.",
 };
 ```
 
