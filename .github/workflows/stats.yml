@@ -1,5 +1,4 @@
-# Maakt de "GitHub stats" en "Top languages" kaarten zelf aan
-# (de gedeelde github-readme-stats.vercel.app is overbelast en laadt vaak niet).
+# Maakt de "GitHub stats" en "Top languages" kaarten zelf aan, in dezelfde clean stijl.
 name: Update stats cards
 
 on:
@@ -20,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&icon_color=0969DA&custom_title=Stef%27s%20GitHub%2C%20in%20numbers&bg_color=FFFFFF&border_color=D0D7DE&title_color=0969DA&text_color=1F2328&border_radius=10
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -28,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&theme=github_dark
+          options: username=${{ github.repository_owner }}&show_icons=true&icon_color=58A6FF&custom_title=Stef%27s%20GitHub%2C%20in%20numbers&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9&border_radius=10
           path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -36,7 +35,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&custom_title=Languages%20I%20google%20the%20most&bg_color=FFFFFF&border_color=D0D7DE&title_color=0969DA&text_color=1F2328&border_radius=10
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -44,7 +43,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&theme=github_dark
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&custom_title=Languages%20I%20google%20the%20most&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9&border_radius=10
           path: profile/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
