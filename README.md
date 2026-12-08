@@ -2,7 +2,7 @@
 <h3 align="center">A junior developer & designer from Belgium who wants to know <i>why</i> things work 🇧🇪</h3>
 
 <p align="center">
-  <a href="https://stef-hermans.vercel.app/">
+  <a href="https://stef-hermans.vercel.app/?utm_source=github&utm_medium=social&utm_campaign=portfolio&utm_content=bio">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Designer+by+day%2C+developer+by+night;Debugger+24%2F7+%F0%9F%90%9B;Pixels+%2B+code+%3D+%E2%9D%A4%EF%B8%8F;It+works+on+my+machine+%C2%AF%5C_(%E3%83%84)_%2F%C2%AF" />
       <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=520&lines=Designer+by+day%2C+developer+by+night;Debugger+24%2F7+%F0%9F%90%9B;Pixels+%2B+code+%3D+%E2%9D%A4%EF%B8%8F;It+works+on+my+machine+%C2%AF%5C_(%E3%83%84)_%2F%C2%AF" alt="Typing SVG" />
@@ -26,7 +26,7 @@ const stef = {
 };
 ```
 
-<p align="left">👉 All of my projects are available at <a href="https://stef-hermans.vercel.app/"><b>stef-hermans.vercel.app</b></a></p>
+<p align="left">👉 All of my projects are available at <a href="https://stef-hermans.vercel.app/?utm_source=github&utm_medium=social&utm_campaign=portfolio&utm_content=bio"><b>stef-hermans.vercel.app</b></a></p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
